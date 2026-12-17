@@ -1,5 +1,10 @@
 # ScanLive Sweep changelog
 
+## 0.4.1
+
+- Dragging the ranges section taller or shorter is smooth: a line shows where the list will end and the panel is redrawn once when you let go. Before, the whole panel was laid out on every mouse movement and lagged seconds behind.
+- When the Scanner Activity window is narrow, the card that stays is Full scan (the time per pass), not Hop.
+
 ## 0.4.0
 
 Updates
