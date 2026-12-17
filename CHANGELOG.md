@@ -1,5 +1,10 @@
 # ScanLive Sweep changelog
 
+## 0.4.4
+
+- The Mute option on each range has been removed. There is one switch again, for everything: Configure > Scanning > Mute the audio while scanning. On: muted while scanning, opens on a signal. Off: never muted.
+- The unmute delay applies to every range again.
+
 ## 0.4.3
 
 - Mute follows the range being scanned: the audio is muted while the scanner is on a range with Mute ticked and open while it is on a range without. When both kinds are scanned together the audio opens and closes as the scanner moves between them, several times a second.
