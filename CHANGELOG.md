@@ -1,5 +1,10 @@
 # ScanLive Sweep changelog
 
+## 0.3.8
+
+- Configure opens much faster. It took about ten seconds and froze SDR# while it opened; it now takes about two seconds the first time and about one second after that.
+- Configure builds each page when you first open it, so the first visit to a page takes a moment.
+
 ## 0.3.7
 
 - New look: the side panel and the Configure window are rebuilt as rounded cards in a graphite accent, in SDR#'s light and dark themes.
