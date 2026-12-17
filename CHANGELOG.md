@@ -1,5 +1,10 @@
 # ScanLive Sweep changelog
 
+## 0.4.5
+
+- While scanning, the whole frequency at the top of SDR# now moves: the display steps through the channels being scanned. Before, only the MHz digits moved and the kHz digits stayed at the last channel stopped on. Detection is unaffected, and the scan is as fast as before (0.13 to 0.14 s per pass on the test set-up, before and after).
+- The Update button stays at the top of the side panel after you choose Later, instead of disappearing until SDR# is restarted.
+
 ## 0.4.4
 
 - The Mute option on each range has been removed. There is one switch again, for everything: Configure > Scanning > Mute the audio while scanning. On: muted while scanning, opens on a signal. Off: never muted.
