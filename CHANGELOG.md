@@ -1,5 +1,13 @@
 # ScanLive Sweep changelog
 
+## 0.4.2
+
+- A channel can be given a sub-tone (CTCSS). The scan then stays on it only when that tone is on the signal; a signal with another tone, or with none after about 2.5 seconds, is passed over and is not logged or recorded.
+- Set it in the Channels tab (the new Tone column), or right-click a channel in Scanner Activity and choose "Only for a tone". If a tone is on the channel at that moment it is filled in for you.
+- A typed tone becomes the nearest standard one (241 becomes 241.8). Leave it empty for any signal.
+- Mute: each range's Mute option now works on its own. Before, it did nothing unless "Mute the audio while scanning" was also switched on in Configure. That switch now only covers channels that belong to no range.
+- Mute while hopping: the audio no longer opens and closes several times a second when muted and open ranges are scanned together. It is muted while hopping if any range being scanned is muted, and open only when all of them are open. After a signal, the wait time follows that channel's own range.
+
 ## 0.4.1
 
 - Dragging the ranges section taller or shorter is smooth: a line shows where the list will end and the panel is redrawn once when you let go. Before, the whole panel was laid out on every mouse movement and lagged seconds behind.
