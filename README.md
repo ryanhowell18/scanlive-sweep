@@ -36,7 +36,7 @@ The full guide, from a PC with nothing installed to a working scan, is in the [u
 
 ## Updating
 
-From 0.3.7 the plugin updates itself. When a newer release is out, an **Update** button appears at the top of the side panel. Click it and SDR# closes, the plugin is replaced and SDR# starts again. Your ranges, channels, lockouts, profiles and settings are kept.
+From 0.3.7 the plugin updates itself. When a newer release is out, an **Update** button appears at the top of the side panel. Click it to see what is new and choose Update now, Later or Skip this version. Updating closes SDR#, replaces the plugin and starts SDR# again. From 0.4.0, Configure > Updates can also put the previous version back. Your ranges, channels, lockouts, profiles and settings are kept.
 
 The check can be switched off in **Configure > Updates**, and nothing is installed without your click.
 

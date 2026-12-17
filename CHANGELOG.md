@@ -1,5 +1,63 @@
 # ScanLive Sweep changelog
 
+## 0.4.0
+
+Updates
+- The Update button now opens a window that shows what is new and asks: Update now, Later, or Skip this version.
+- Configure > Updates has a Go back button that puts back the version the last update replaced.
+- An update that cannot work now says why instead of failing silently: SDR# in a protected folder such as Program Files, a download that stalls, SDR# that does not close.
+- Updates work when the Windows user name or the SDR# folder has accents, a percent sign or other unusual characters.
+- The downloaded files are removed after an update.
+- The download shows its progress, and clicking the button again cancels it.
+- Libraries an older version left behind are removed by the update.
+- Two SDR# open at once no longer share one download.
+
+Scanning
+- A stopped or paused scan now costs almost nothing. Before, the plugin kept analysing the whole spectrum about 300 times a second with nobody reading the result.
+- The scan steps as soon as each spectrum is ready instead of waiting for a low-priority Windows timer. This is aimed at the slow scan with the SDR# window maximised.
+- Auto mode: a correct AM or NFM decision is no longer undone a moment later; a weak signal is tested again, up to four times, instead of once; the test no longer counts noise from a carrier that dropped, or samples from the previous channel.
+- Auto mode no longer reads the previous band's spectrum when you step to a channel by hand.
+- The plugin is on from the moment SDR# starts, so the scan hotkey works before the panel has been opened.
+- Sample blocks that are going to be thrown away after a retune are no longer copied first.
+- A spectrum is never read while it is being rewritten: the scan waits for the next one instead.
+- Sub-tones 150.0 and 151.4 Hz can now be reported (they were too close together for the old test).
+- None of this changes how a channel is judged active: the level, floor, Trigger, Hyst and Average maths are untouched.
+
+Recording
+- Two hits on one channel in the same second no longer share a file, and a very long channel name can no longer cut the time out of the file name (which made each hit overwrite the last).
+- A disk that fills up or disconnects can no longer close SDR#.
+- A hit too short to keep no longer leaves empty day, group and channel folders behind.
+
+Files
+- The lists are saved by a background thread, and only the ones that changed, so a slow disk or virus scanner cannot stall the scan.
+- Imports cope with spreadsheet files that use semicolons and comma decimals (145,5;Tower).
+- A range name containing | keeps its place in profiles, and a profile can be called Name.
+- SDR# closes promptly when the log folder is on a network share that has gone away.
+- Webhook alerts give up after 8 seconds and never queue up behind a dead address.
+
+Screens
+- Configure and the side panel are rebuilt on their own rounded controls. The old hidden controls that were kept in step behind them are gone, and so is the work the side panel did every half second for things no longer shown.
+- Number boxes: Up and Down keys, the mouse wheel when the box has the focus, and hold minus or plus to repeat.
+- Dropdowns: Up and Down keys change the choice.
+- Range tiles: Tab to the list, arrows to move, Space to switch a range, Enter to edit it.
+- A long note at the bottom of a card no longer pushes that card's number boxes out of line (the Audio page).
+- The Channels filter fills the list once after you stop typing, not on every key.
+- The levels strip scales on high-DPI screens.
+- The Log window's Totals view updates its rows in place after a hit instead of rebuilding the whole list.
+- The old hidden layout behind Configure and the side panel has been removed.
+
+Other fixes
+- Number boxes accept 12.5 and 12,5 on any PC, and store what they show.
+- Clicking a range tile just after the range list changed no longer switches the wrong range.
+- Switched-off buttons and switches in Configure now look switched off.
+- Configure shows the current "follow zoom" state when reopened, and the keys page names the right shortcut in "same as".
+- The lists are saved every 60 seconds by the clock, not by a count that slowed down with the scan.
+
+## 0.3.9
+
+- Configure: switching between pages is now quick. Going back to a page took up to two seconds; it now takes about a tenth of a second. The first visit to a page in a session still takes up to a second while it is built.
+- Configure opens a little faster again.
+
 ## 0.3.8
 
 - Configure opens much faster. It took about ten seconds and froze SDR# while it opened; it now takes about two seconds the first time and about one second after that.
