@@ -1,5 +1,9 @@
 # ScanLive Sweep changelog
 
+## 0.4.9
+
+- Fixed: after a scan, SDR#'s frequency could jump back to the step grid when you tuned by hand, even with Snap unticked. If Snap was on when Scan was pressed, the scanner switched it back on at Stop without the tick box showing it, also when you had unticked it in the meantime. The scanner now switches Snap off only for the instant it sets a frequency and leaves it as it found it.
+
 ## 0.4.8
 
 - New: type a channel in by hand. In Scanner Channels the plus button now offers two choices: "Save the current frequency" (what it did before) and "Type a channel in...", which opens a small form for the frequency, name, mode, bandwidth, group and an optional sub-tone. A frequency that is already in the list is refused with a note.
