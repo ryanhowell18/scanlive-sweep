@@ -1,8 +1,16 @@
 # ScanLive Sweep changelog
 
+## 0.4.10
+
+- New warning: SDR#'s Band Plan can change the mode and step by itself as the frequency moves (its options "Show on spectrum" and "Auto update radio settings", both on in a fresh SDR#). When a scan starts with both ticked, the side panel says "Band Plan auto-update is on"; hover it for what to untick.
+- The scanner now applies a channel's mode again after tuning to it, so its mode wins over Band Plan's on every hit.
+- Frequencies are shown in full, in MHz, in Scanner Channels and Scanner Log: 155.93125 instead of 155.9313. The side panel and the Scanner Activity read-out show the full frequency too. Nothing stored has changed: the lists used to round what they showed.
+- Edit ranges: the Audio filter heading's tooltip now says what Off costs a voice recording (a DC offset and no de-emphasis, so AM sounds lopsided) and that Off suits DSD+ and other decoders.
+- Corrected the 0.4.9 note below: the Snap tick did come back; it was not hidden.
+
 ## 0.4.9
 
-- Fixed: after a scan, SDR#'s frequency could jump back to the step grid when you tuned by hand, even with Snap unticked. If Snap was on when Scan was pressed, the scanner switched it back on at Stop without the tick box showing it, also when you had unticked it in the meantime. The scanner now switches Snap off only for the instant it sets a frequency and leaves it as it found it.
+- Fixed: after a scan, SDR#'s frequency could jump back to the step grid when you tuned by hand, even with Snap unticked. If Snap was on when Scan was pressed, the scanner ticked it again at Stop, also when you had unticked it in the meantime. With Snap ticked, SDR#'s up and down buttons snap the frequency to the step grid before they move it. The scanner now switches Snap off only for the instant it sets a frequency and leaves it as it found it.
 
 ## 0.4.8
 
