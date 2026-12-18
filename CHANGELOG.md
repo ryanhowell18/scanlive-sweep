@@ -1,5 +1,10 @@
 # ScanLive Sweep changelog
 
+## 0.4.6
+
+- While scanning, the frequency at the top of SDR# now behaves as it does in Frequency Scanner: it shows the middle of the slice of band being scanned, so every group of digits changes as the scan moves, and the tuning line stays in the middle of the spectrum. The 0.4.5 version, which crept along one channel at a time, is gone.
+- It can be switched off: Configure > Display > While scanning. Off, the tuning line stays where the last channel left it and the kHz digits hardly move, as before 0.4.5.
+
 ## 0.4.5
 
 - While scanning, the whole frequency at the top of SDR# now moves: the display steps through the channels being scanned. Before, only the MHz digits moved and the kHz digits stayed at the last channel stopped on. Detection is unaffected, and the scan is as fast as before (0.13 to 0.14 s per pass on the test set-up, before and after).
