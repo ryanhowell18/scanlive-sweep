@@ -1,5 +1,22 @@
 # ScanLive Sweep changelog
 
+## 0.4.8
+
+- New: type a channel in by hand. In Scanner Channels the plus button now offers two choices: "Save the current frequency" (what it did before) and "Type a channel in...", which opens a small form for the frequency, name, mode, bandwidth, group and an optional sub-tone. A frequency that is already in the list is refused with a note.
+- The Scanner Channels and Scanner Log tabs have the same new look as the Edit windows: the table sits in a rounded card, the headings are small capitals, the filter is a rounded box and the buttons use the graphite colour.
+- In Scanner Channels the Enabled tick is now a switch (click it, or press Space), and the mode is a round pill in both tabs.
+- Nothing about what the tabs do has changed: sorting, filtering, editing, right-click, import and export work as before.
+- The right-click menu, and every drop-down list (Mode, Profile, the lists in Configure and in Edit ranges), are now round-cornered cards with a soft highlight and a drawn tick. They follow the dark theme too: the drop-down lists used to stay white.
+- Scanner Channels shows step and bandwidth in kHz ("12.5 kHz"), the same as the Edit ranges window. Type a value in kHz; a whole number of Hz such as 12500 is still understood.
+- The Scanner Activity toolbar matches the other two tabs: white button groups on the grey page.
+- Configure > Detection: the Noise floor list now reads "Per channel" and "Per frame"; the longer text was cut off. The tooltip still explains both.
+- The X (delete) icon is redrawn with the same line weight as the other toolbar icons.
+- Fixed: in Scanner Channels, clicking the Bandwidth, Step, Frequency, Start, Stop or Hits heading sorts by value. They sorted as text, so 200 kHz came before 25 kHz.
+- Fixed: a value that is refused in Scanner Channels keeps what you typed and its red note until you correct it. Both used to vanish within half a second.
+- Fixed: the "Only for a tone" prompt accepts an empty box, as its caption says (empty = any signal).
+- Fixed: in Edit ranges, two quick clicks on a switch now switch it twice; the second click was dropped.
+- Tidied: code that nothing used any more has been removed, and the Edit ranges window shares its table drawing with the other windows.
+
 ## 0.4.7
 
 - The Edit ranges window has a new look, matching Configure: a search box, a Show filter (all, switched on, switched off), labelled Import, Export, Add preset and New range buttons, and the ranges in one clean table.
