@@ -1,5 +1,18 @@
 # ScanLive Sweep changelog
 
+## 0.4.7
+
+- The Edit ranges window has a new look, matching Configure: a search box, a Show filter (all, switched on, switched off), labelled Import, Export, Add preset and New range buttons, and the ranges in one clean table.
+- Each range has a switch, its frequencies as one "from – to" span in MHz, and its mode in a plain round pill.
+- Step, Mode, Bandwidth and Audio filter have an arrow that lists the usual values, and you can still type your own: double click a value, or just start typing. Step and bandwidth are in kHz (12.5, 8.333); the frequency span is typed as 118 - 137.
+- Hover a row for Duplicate and Delete. Delete now asks first.
+- A value that cannot be used is refused and the range keeps what it had, with a note at the bottom of the window.
+- The Edit profiles window has the same new look. Profiles are listed on the left, with a Startup pill on the one SDR# starts with. On the right are the chosen profile's name, scan mode, Trigger, Hyst, Detect and Wait, a "Start SDR# with this profile" switch, and its ranges with a switch each, a search box and a Show filter (all, in this profile, not in it).
+- Ranges are now added, changed and deleted in one place: the Edit ranges button in the Edit profiles window opens the Edit ranges window.
+- Double-clicking a range tile in the side panel opens the Edit ranges window with that range selected. The old single-range editor is gone.
+- The small prompts (name a channel, save a profile, attenuation, tone) and the update window have the same new look. In the prompts, Enter is OK and Escape is Cancel.
+- The Update button stays at the top of the side panel after you choose Later.
+
 ## 0.4.6
 
 - While scanning, the frequency at the top of SDR# now behaves as it does in Frequency Scanner: it shows the middle of the slice of band being scanned, so every group of digits changes as the scan moves, and the tuning line stays in the middle of the spectrum. The 0.4.5 version, which crept along one channel at a time, is gone.
